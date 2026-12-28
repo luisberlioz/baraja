@@ -576,7 +576,8 @@ TEST(BarajaTests, ApproxBestMove) {
     //Baraja B(71);
     Baraja B;
     B.shuffle();
-    B.start_with({Naipe("7H"), Naipe("JC"), Naipe("AD"), Naipe("5C"), Naipe("QS")});
+    //B.start_with({Naipe("7H"), Naipe("JC"), Naipe("AD"), Naipe("5C"), Naipe("QS")});
+    B.start_with({Naipe("7H"), Naipe("JC"), Naipe("JD"), Naipe("5C"), Naipe("QS")});
     B.print(5);
     int best_move = B.approx_best_move(1500);
     vector<int> hold_vec = actions[best_move];
